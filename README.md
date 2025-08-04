@@ -2,7 +2,7 @@
 
 ![Shubham's Banner](https://media.licdn.com/dms/image/v2/D5616AQHRZ6Svl98rjQ/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1721740547808?e=1744848000&v=beta&t=iAi5tW-CU_9b8kiU667f-y51bLzA5bM6wZiTDhgizn0) <!-- Replace with your custom banner -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=vercel)](https://www.shubhamtade.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=vercel)](https://shubhamtade.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shubham-tade)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/shubhamtade)
 [![Resume](https://img.shields.io/badge/Resume-Download-green?style=for-the-badge&logo=adobeacrobatreader)](https://shubhamtade.vercel.app/assets/resume-C5JiaIWB.pdf)
