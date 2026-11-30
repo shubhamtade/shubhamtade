@@ -1,443 +1,178 @@
-# 👋 Hi, I'm Shubham Tade
+<h1 align="center">👋 Hi, I'm Shubham Tade</h1>
 
-### Associate Software Engineer | AI/ML | Generative AI | Computer Vision | Python | React.js
+<p align="center">
+  <b>Associate Software Engineer · AI/ML Deployment · Computer Vision · Generative AI · Full-Stack · Web3</b><br/>
+  I build AI-powered products, web &amp; mobile apps and blockchain solutions, and I take them to production.
+</p>
+
+<p align="center">
+  <a href="https://www.shubhamtade.in"><img src="https://img.shields.io/badge/Portfolio-shubhamtade.in-FF5B2E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/shubham-tade/"><img src="https://img.shields.io/badge/LinkedIn-shubham--tade-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:shubham.tade94@gmail.com"><img src="https://img.shields.io/badge/Email-shubham.tade94%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.shubhamtade.in/#hire"><img src="https://img.shields.io/badge/Open_to-Freelance_projects-2FBF71?style=for-the-badge" alt="Open to freelance"/></a>
+</p>
 
 > **"Started with curiosity. Continuing with purpose."** 🚀
 
-I'm a Software Engineer with a strong foundation in **frontend, backend, and application development**, currently expanding my expertise into **Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, Computer Vision, RAG, and AI Engineering**.
-
-My journey has taken me from learning computer science and building software applications to working on production systems, project deployment, system integration, and now building toward a career in **AI/ML Engineering**.
-
-I enjoy building and deploying real-world applications that combine **software engineering, APIs, AI/ML models, backend services, and modern user experiences**.
+I'm a software engineer who has been shipping since 2017: first my own companies, then web, mobile and desktop apps, and now **AI/ML systems in production** at Nervesparks. I enjoy the whole path from idea to deployment: models, APIs, backends, clean UIs and the integration work that makes them reliable.
 
 ---
 
-# 🚀 My Journey
+## 🚀 Featured projects
+
+Six full-stack products, each with a README, a demo video and open source code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shubhamtade/visionguard-ppe"><img src="https://raw.githubusercontent.com/shubhamtade/visionguard-ppe/main/docs/media/banner.png" alt="VisionGuard PPE"/></a>
+<br/><b><a href="https://github.com/shubhamtade/visionguard-ppe">VisionGuard PPE</a></b> · Computer vision<br/>
+Spots workers without a helmet or vest on live CCTV, with real-time alerts, snapshot evidence and compliance analytics.<br/>
+<sub>YOLO11 · ByteTrack · OpenCV · Vision LLM · FastAPI · React</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shubhamtade/docmind"><img src="https://raw.githubusercontent.com/shubhamtade/docmind/main/docs/media/banner.png" alt="DocMind"/></a>
+<br/><b><a href="https://github.com/shubhamtade/docmind">DocMind</a></b> · LLM + RAG<br/>
+Chat with company documents in English or Hindi. Every answer cites the exact page, and it says "not found" instead of guessing.<br/>
+<sub>Hybrid RAG · BM25 · LLMs · FastAPI · MongoDB · React</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shubhamtade/chaincert"><img src="https://raw.githubusercontent.com/shubhamtade/chaincert/main/docs/media/banner.png" alt="ChainCert"/></a>
+<br/><b><a href="https://github.com/shubhamtade/chaincert">ChainCert</a></b> · Blockchain / Web3<br/>
+Tamper-proof certificates on the blockchain. Anyone can verify by QR code, ID or PDF in seconds, with no wallet needed.<br/>
+<sub>Solidity · Hardhat · IPFS · web3.py · FastAPI · React</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shubhamtade/modelops-board"><img src="https://raw.githubusercontent.com/shubhamtade/modelops-board/main/docs/media/banner.png" alt="ModelOps Board"/></a>
+<br/><b><a href="https://github.com/shubhamtade/modelops-board">ModelOps Board</a></b> · MLOps<br/>
+Self-hosted monitoring for ML models in production: latency, errors, deployments, alerts and an AI team that explains incidents.<br/>
+<sub>FastAPI · WebSockets · MongoDB · Python SDK · React</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shubhamtade/faceattend"><img src="https://raw.githubusercontent.com/shubhamtade/faceattend/main/docs/media/banner.png" alt="FaceAttend"/></a>
+<br/><b><a href="https://github.com/shubhamtade/faceattend">FaceAttend</a></b> · Desktop app<br/>
+Offline face-recognition attendance: guided enrollment, marking in under a second, and reports to Excel, CSV and PDF.<br/>
+<sub>OpenCV (YuNet + SFace) · Electron · FastAPI · React</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shubhamtade/signspeak"><img src="https://raw.githubusercontent.com/shubhamtade/signspeak/main/docs/media/banner.png" alt="SignSpeak"/></a>
+<br/><b><a href="https://github.com/shubhamtade/signspeak">SignSpeak</a></b> · Accessibility AI<br/>
+Indian Sign Language to text and speech, live in the browser, with practice mode and one-click model training.<br/>
+<sub>MediaPipe · TensorFlow · LLMs · FastAPI · React</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>▶ See them running (preview GIFs)</b></summary>
+<br/>
+
+| VisionGuard PPE | DocMind | ChainCert |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/shubhamtade/visionguard-ppe/main/docs/media/demo-preview.gif" alt="VisionGuard demo"/> | <img src="https://raw.githubusercontent.com/shubhamtade/docmind/main/docs/media/demo-preview.gif" alt="DocMind demo"/> | <img src="https://raw.githubusercontent.com/shubhamtade/chaincert/main/docs/media/demo-preview.gif" alt="ChainCert demo"/> |
+| **ModelOps Board** | **FaceAttend** | **SignSpeak** |
+| <img src="https://raw.githubusercontent.com/shubhamtade/modelops-board/main/docs/media/demo-preview.gif" alt="ModelOps Board demo"/> | <img src="https://raw.githubusercontent.com/shubhamtade/faceattend/main/docs/media/demo-preview.gif" alt="FaceAttend demo"/> | <img src="https://raw.githubusercontent.com/shubhamtade/signspeak/main/docs/media/demo-preview.gif" alt="SignSpeak demo"/> |
+
+Full 2-minute demo videos are linked in each project's README and on [shubhamtade.in](https://www.shubhamtade.in/#lab).
+</details>
+
+---
+
+## 💼 Experience
+
+| Role | Company | When |
+|---|---|---|
+| 🤖 **Associate Software Engineer**, Lead Project Deployment (AIML) | Nervesparks India Pvt. Ltd. | Jun 2026 – present |
+| 💻 **Software Engineer**, Frontend (web, mobile, desktop) | Ogive Technology | Jun 2025 – May 2026 |
+| ⚛️ **Frontend Developer**, Fellowship Program | Crio.Do | Jun 2024 – May 2025 |
+| 🌐 **Web Developer & Graphics Designer** | Freelance | 2021 – 2022 |
+| 💻 **Backend Developer Intern** (Node.js, Express, Firebase) | — | 2020 |
+
+**Right now:** I own the implementation, testing, troubleshooting and delivery of AI/ML applications. I connect ML capabilities to interfaces, APIs, backend services and deployment environments, and work with stakeholders through reviews to production go-live.
+
+**Before that:** I built and maintained client web, mobile and desktop apps with React.js, React Native and Electron.js, integrated REST APIs and Python/FastAPI ML services, and shipped production-style React apps through code reviews and Git workflows.
+
+**Founder years (2017 – 2021):** Pexova Technology (web studio), Fozomi Food Delivery and PepperGrub Delivery. I handled design, build, deployment and operations, so I think about users and launches, not just code.
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+
+**AI / ML**<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LLMs · RAG](https://img.shields.io/badge/LLMs_·_RAG-8B5CF6?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+**Frontend, mobile &amp; desktop**<br/>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-191919?style=flat-square&logo=electron&logoColor=9FEAF9)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**Backend &amp; data**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Web3, DevOps &amp; tools**<br/>
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black)
+![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
+## 🧠 Where I'm heading
+
+From software engineering to **AI engineering**: building complete intelligent products, not just calling AI APIs.
 
 ```text
-2010
-  │
-  ▼
-🎓 School & Computer Science
-12th Board — 58.12%
-  │
-  │
-2012
-  │
-  ▼
-🎓 B.Tech — Computer Science
-CGPA — 8.17
-  │
-  │
-2020
-  │
-  ▼
-💻 Backend Developer Intern
-Node.js • Express.js • Firebase
-  │
-  │
-2021 ─────────────── 2022
-  │
-  ▼
-🌐 Web Developer & Graphics Designer
-Node.js • Express.js • MySQL
-  │
-  │
-2024 ─────────────── 2025
-  │
-  ▼
-⚛️ Frontend Web Developer
-Crio.Do — Fellowship Program
-React.js • JavaScript • HTML • CSS
-  │
-  │
-2025 ─────────────── 2026
-  │
-  ▼
-💻 Software Engineer
-Ogive Technology
-Web • Mobile • Desktop
-React.js • React Native • Electron.js
-  │
-  │
-2026 ─────────────── Present
-  │
-  ▼
-🤖 Associate Software Engineer
-Nervesparks
-Lead Project Deployment — AIML
-AI/ML Deployment • Integration • Testing • Delivery
-  │
-  │
-  ▼
-2026 → 2027
-  │
-  ▼
-🧠 AI/ML Engineering Journey
-Python • Data Science • Machine Learning
-Deep Learning • Computer Vision
-NLP • Transformers • Generative AI
-RAG • Vector Databases • LLMs
-Agentic AI • AI Application Engineering
-  │
-  ▼
-🎯 Goal
-AI/ML Engineer
-Building & Deploying Real-World Intelligent Systems
+Problem → Data → Model → Evaluation → API / Backend → Frontend → Integration → Deployment → Monitoring
 ```
 
----
+**Currently deepening:** deep learning, computer vision, NLP & transformers, LLM application engineering, RAG & vector databases, agentic AI, MLOps and GPU-accelerated inference.
 
-# 💼 Professional Experience
-
-## 🤖 Associate Software Engineer — Nervesparks
-
-**Lead Project Deployment — AIML**
-`Jun 2026 – Present`
-
-* Working on end-to-end **AI/ML project deployment and technical implementation**.
-* Handling **system integration, application integration, testing, troubleshooting, and technical delivery**.
-* Integrating AI/ML capabilities with **frontend applications, APIs, and backend services**.
-* Collaborating with stakeholders to understand requirements and coordinate implementation.
-* Supporting project milestones from technical implementation through deployment.
-* Working toward reliable and production-ready delivery of **AI/ML-focused applications**.
+**Engineering philosophy:** `Learn → Build → Break → Debug → Improve → Deploy → Repeat`
 
 ---
 
-## 💻 Software Engineer — Ogive Technology
-
-`Jun 2025 – May 2026`
-
-* Developed end-to-end applications across **Web, Mobile, and Desktop platforms**.
-* Built responsive interfaces using **React.js and Tailwind CSS**.
-* Developed cross-platform applications using **React Native and Electron.js**.
-* Integrated backend APIs and services into production applications.
-* Worked on application development, debugging, integration, testing, and delivery.
-
----
-
-## ⚛️ Frontend Web Developer — Crio.Do
-
-**Fellowship Program**
-`Jun 2024 – Jun 2025`
-
-* Developed frontend applications using **React.js, JavaScript, HTML, and CSS**.
-* Participated in code reviews and collaborative development.
-* Worked on real-world software development projects.
-* Strengthened frontend engineering, problem-solving, and development practices.
-
----
-
-## 🌐 Web Developer & Graphics Designer
-
-`2021 – 2022`
-
-* Worked on web application development using **Node.js and Express.js**.
-* Worked with **MySQL** for application data management.
-* Contributed to web development and graphics-related projects.
-* Built practical experience across both development and visual design.
-
----
-
-## 💻 Backend Developer Intern
-
-`2020`
-
-* Worked with **Node.js and Express.js** for backend development.
-* Used **Firebase** for application services and data management.
-* Gained practical experience in backend development and application architecture.
-
----
-
-# 🧠 AI / ML Learning Journey
-
-I'm currently following a structured path toward **AI/ML Engineering**, building knowledge from fundamentals to production-oriented AI applications.
-
-```text
-🐍 Python
-      ↓
-📊 Data Analysis & Statistics
-      ↓
-🤖 Machine Learning
-      ↓
-⚙️ ML Engineering
-      ↓
-🧠 Deep Learning
-      ↓
-👁️ Computer Vision
-      ↓
-📝 NLP & Transformers
-      ↓
-✨ Generative AI
-      ↓
-🔎 RAG & Vector Databases
-      ↓
-🧩 LLM Application Engineering
-      ↓
-🤝 Agentic AI
-      ↓
-🚀 AI Application Deployment
-      ↓
-🎯 AI/ML Engineer
-```
-
-### Current Focus
-
-* Python for AI/ML
-* Data Science fundamentals
-* Statistics & mathematics for ML
-* Machine Learning
-* Deep Learning
-* Computer Vision
-* NLP
-* Transformers
-* Generative AI
-* Large Language Models
-* Retrieval-Augmented Generation (RAG)
-* Vector Databases
-* AI Agents / Agentic AI
-* FastAPI
-* AI application development
-* Model experimentation
-* GPU-accelerated AI/ML
-* AI/ML deployment and integration
-
----
-
-# 🛠️ Technical Skills
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-
-### Mobile & Desktop
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Electron](https://img.shields.io/badge/Electron-191919?style=for-the-badge\&logo=electron\&logoColor=9FEAF9)
-
-### Backend & APIs
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-
-### AI / ML
-
-```text
-Python
-├── NumPy
-├── Pandas
-├── Matplotlib
-├── Scikit-learn
-├── PyTorch
-├── TensorFlow
-│
-├── Machine Learning
-├── Deep Learning
-├── Computer Vision
-├── NLP
-├── Transformers
-├── Generative AI
-├── LLMs
-├── RAG
-├── Vector Databases
-└── Agentic AI
-```
-
-### Databases & Services
-
-```text
-MySQL
-Firebase
-REST APIs
-Vector Databases
-Backend Services
-```
-
-### Development & Deployment
-
-```text
-Git
-GitHub
-API Integration
-System Integration
-Application Testing
-Debugging
-Troubleshooting
-Deployment
-Technical Delivery
-```
-
----
-
-# 🤖 What I'm Building Toward
-
-My goal is to move beyond simply **using AI APIs** and become an engineer who understands the complete lifecycle of intelligent applications:
-
-```text
-Problem
-  ↓
-Data
-  ↓
-Exploration & Analysis
-  ↓
-Model
-  ↓
-Training
-  ↓
-Evaluation
-  ↓
-AI Application
-  ↓
-API / Backend
-  ↓
-Frontend
-  ↓
-Integration
-  ↓
-Deployment
-  ↓
-Monitoring & Improvement
-```
-
-I want to build systems where **AI is not just a feature, but an integrated part of the product architecture**.
-
----
-
-# 🚀 Current Projects & Areas of Exploration
-
-I'm actively exploring and building projects around:
-
-* 🤖 AI-powered applications
-* 🔎 Retrieval-Augmented Generation (RAG)
-* 📚 Local document intelligence
-* 🧠 LLM-powered applications
-* 👁️ Computer Vision
-* 📝 NLP applications
-* 🧩 AI Agents
-* ⚡ FastAPI-based AI backends
-* 🖥️ AI-powered desktop applications
-* 🔌 AI + API integrations
-* 🚀 AI/ML deployment
-* 🧪 Model experimentation
-
----
-
-# 📈 Career Direction
-
-```text
-Software Engineering
-        │
-        ▼
-Application Development
-        │
-        ▼
-Backend + API Integration
-        │
-        ▼
-AI/ML Project Deployment
-        │
-        ▼
-Machine Learning
-        │
-        ▼
-Deep Learning
-        │
-        ▼
-Generative AI
-        │
-        ▼
-RAG + LLMs
-        │
-        ▼
-Agentic AI
-        │
-        ▼
-Production AI Systems
-        │
-        ▼
-🎯 AI/ML Engineer
-```
-
----
-
-# 🎯 My Goal
-
-> **Become a strong AI/ML Engineer capable of designing, building, integrating, and deploying real-world intelligent systems.**
-
-I'm working toward combining my existing **software engineering experience** with strong **AI/ML fundamentals and production engineering skills**.
-
-The long-term goal is not just to build models — it is to build **complete, scalable, useful AI products**.
-
----
-
-# 🌱 Currently Learning
-
-* 🐍 Advanced Python
-* 📊 Data Science
-* 📐 Statistics & Mathematics for ML
-* 🤖 Machine Learning
-* 🧠 Deep Learning
-* 👁️ Computer Vision
-* 📝 NLP
-* 🔥 PyTorch / TensorFlow
-* ✨ Generative AI
-* 🧠 LLMs & Transformers
-* 🔎 RAG
-* 🗄️ Vector Databases
-* 🤝 Agentic AI
-* ⚡ FastAPI
-* ☁️ AI/ML Deployment
-* 🧪 MLOps & Production AI
-
----
-
-# 💡 Engineering Philosophy
-
-```text
-Learn → Build → Break → Debug → Improve → Deploy → Repeat
-```
-
-I believe the fastest way to grow as an engineer is to **learn concepts, build real projects, solve problems, and continuously improve**.
-
----
-
-# 📊 GitHub Stats
+## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="Shubham's GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shubhamtade&show_icons=true&theme=tokyonight&hide_border=true" alt="Shubham's GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamtade&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhamtade&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
 
-# 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI/ML engineers, researchers, and people building interesting technology.
-
-* 💼 LinkedIn — [Connect with me](https://google.com)
-* 🐙 GitHub — [Explore my projects](https://github.com/shubhamtade)
-* 📧 Email — shubham.tade94@gmail.com
-
----
-
 <p align="center">
-
-### 🚀 From Software Engineering → AI Engineering
-
-**Learning every day. Building every day. Moving forward every day.**
-
-⭐ If you find my projects interesting, feel free to explore my repositories!
-
+  <b>Have a project in mind?</b> I'm available for freelance work in AI/ML, computer vision, web &amp; mobile apps and Web3.<br/>
+  <a href="https://www.shubhamtade.in/#hire">Start a conversation →</a>
 </p>
